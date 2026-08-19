@@ -1,0 +1,24 @@
+{
+  "name": "dsa-spaced-repetition-tracker",
+  "version": "1.0.0",
+  "description": "DSA Spaced Repetition Tracker for NeetCode 150",
+  "scripts": {
+    "start": "concurrently -n \"SERVER,CLIENT\" -c \"blue.bold,magenta.bold\" \"npm run server\" \"npm run client\"",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue.bold,magenta.bold\" \"npm run server\" \"npm run client\"",
+    "server": "npm run start --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [
+    "dsa",
+    "neetcode",
+    "spaced-repetition",
+    "leetcode",
+    "revision-tracker"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
